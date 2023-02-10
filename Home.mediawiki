@@ -1,0 +1,3 @@
+Welcome to the awesome-computercraft wiki!
+
+See [[FAQ]] for more details.
